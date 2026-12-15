@@ -1,4 +1,3 @@
-```yaml
 <div align="center" dir="auto">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:238636&height=200&section=header&text=alvin-feitsma&fontSize=64&fontColor=e6edf3&fontAlignY=36&desc=Creative%20Product%20Developer%20%C2%B7%202D/3D%20Designer%20%C2%B7%20Technical%20Specialist&descSize=16&descAlignY=56&descColor=8b949e&animation=fadeIn" width="100%" style="max-width: 100%;" />
   <p dir="auto">
