@@ -1,5 +1,5 @@
 <div align="center" dir="auto">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:238636&height=200&section=header&text=Alvin%20Feitsma&fontSize=64&fontColor=e6edf3&fontAlignY=36&desc=Creative%20Product%20Developer%20%C2%B7%202D%2F3D%20Designer%20%C2%B7%20Technical%20Specialist&descSize=16&descAlignY=56&descColor=8b949e&animation=scaleIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:161b22,100:238636&height=200&section=header&text=Alvin%20Feitsma&fontSize=64&fontColor=e6edf3&fontAlignY=36&desc=Creative%20Product%20Developer%20%C2%B7%202D%2F3D%20Designer%20%C2%B7%20Technical%20Specialist&descSize=16&descAlignY=56&descColor=8b949e&animation=scaleIn" width="100%" />
   <p dir="auto">
     <a href="https://github.com/alvin-feitsma?tab=repositories">
       <img src="https://img.shields.io/badge/Repositories-238636?style=flat-square&logo=github&logoColor=white" />
