@@ -70,7 +70,6 @@ jobs:
           with open(svg_path, "r", encoding="utf-8") as f:
               svg = f.read()
 
-          # Locate the existing language legend group (starts near x="370" y="450" in standard 1280x850 viewBox)
           pattern = re.compile(r'(<g transform="translate\(370,\s*450\)">)(.*?)(</g>)', re.DOTALL)
           match = pattern.search(svg)
           if match:
