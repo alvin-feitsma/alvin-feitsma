@@ -16,11 +16,11 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN }}
           filename: github-metrics.svg
 
-          # Base layout & dark theme (header placed cleanly at top)
+          # Compact layout so it fits & centers cleanly across desktop and mobile
           base: header, activity, community, repositories, metadata
           config_timezone: Europe/Amsterdam
           config_twemoji: yes
-          config_display: large
+          config_display: compact
           config_order: header, base.activity, base.community, base.repositories, isocalendar, languages, habits, activity
 
           # Isometric 3D contribution calendar
@@ -61,22 +61,22 @@ jobs:
               letter-spacing: 0.3px;
             }
             @keyframes barGlow {
-              0%, 100% { filter: drop-shadow(0 0 2px rgba(45, 212, 191, 0.2)); }
-              50% { filter: drop-shadow(0 0 7px rgba(168, 85, 247, 0.55)); }
+              0%, 100% { filter: drop-shadow(0 0 2px rgba(45, 212, 191, 0.25)); }
+              50% { filter: drop-shadow(0 0 8px rgba(168, 85, 247, 0.65)); }
+            }
+            @keyframes floatCard {
+              0%, 100% { transform: translateY(0px); }
+              50% { transform: translateY(-2px); }
             }
             .calendar {
-              animation: barGlow 4s ease-in-out infinite;
+              animation: barGlow 3.5s ease-in-out infinite;
             }
             .calendar .day[fill="#9be9a8"] { fill: #115e59; }
             .calendar .day[fill="#40c463"] { fill: #0d9488; }
             .calendar .day[fill="#30a14e"] { fill: #7c3aed; }
             .calendar .day[fill="#216e39"] { fill: #a855f7; }
-            @keyframes fadeSlide {
-              from { opacity: 0; transform: translateY(6px); }
-              to { opacity: 1; transform: translateY(0); }
-            }
             section {
-              animation: fadeSlide 0.8s ease-out forwards;
+              animation: floatCard 5s ease-in-out infinite;
             }
             .progress {
               rx: 6px;
