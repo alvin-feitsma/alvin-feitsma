@@ -1,5 +1,7 @@
 <div align="center" dir="auto">
+<picture>
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,35:0f766e,75:5b21b6,100:7c3aed&height=200&section=header&text=Alvin%20Feitsma&fontSize=64&fontColor=e6edf3&fontAlignY=36&desc=Creative%20Product%20Developer%20%C2%B7%202D%2F3D%20Designer%20%C2%B7%20Technical%20Specialist&descSize=16&descAlignY=56&descColor=cbd5e1&animation=scaleIn" width="100%" style="max-width: 100%;" />
+</picture>
 <p dir="auto">
 <a href="https://github.com/alvin-feitsma?tab=repositories">
 <img src="https://img.shields.io/badge/Repositories-0f766e?style=flat-square&logo=github&logoColor=white" />
@@ -7,7 +9,9 @@
 <a href="https://github.com/alvin-feitsma?tab=followers">
 <img src="https://img.shields.io/github/followers/alvin-feitsma?style=flat-square&labelColor=0d1117&color=7c3aed&logo=github&logoColor=white&label=Followers" />
 </a>
+<picture>
 <img src="https://komarev.com/ghpvc/?username=alvin-feitsma&style=flat-square&labelColor=0d1117&color=0d9488&label=Visitors" />
+</picture>
 </p>
 <p dir="auto">
 <picture>
@@ -25,40 +29,66 @@
 
 
 ​<div align="center" dir="auto">
-<h3>🧩 Tech Stack</h3>
+<p><b><font size="4">🧩 Tech Stack</font></b></p>
 <table>
 <tbody>
 <tr>
 <td align="right" width="130"><strong>Languages</strong></td>
 <td>
+<picture>
 <img src="https://skillicons.dev/icons?i=kotlin,cpp,rust,ts,js,py,java,cs&theme=dark" height="40" style="max-width: 100%; height: auto; max-height: 40px;" />
+</picture>
 </td>
 </tr>
 <tr>
 <td align="right"><strong>Frameworks</strong></td>
 <td>
+<picture>
 <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express&theme=dark" height="40" style="max-width: 100%; height: auto; max-height: 40px;" />
+</picture>
+<picture>
 <img src="https://img.shields.io/badge/Kotlin_Multiplatform-7c3aed?style=flat&logo=kotlin&logoColor=white" height="26" />
+</picture>
+<picture>
 <img src="https://img.shields.io/badge/JUCE-0f766e?style=flat&logo=juce&logoColor=white" height="26" />
+</picture>
+<picture>
 <img src="https://img.shields.io/badge/ONNX_Runtime-5b21b6?style=flat&logo=onnx&logoColor=white" height="26" />
+</picture>
 </td>
 </tr>
 <tr>
 <td align="right"><strong>Design & Audio</strong></td>
 <td>
+<picture>
 <img src="https://skillicons.dev/icons?i=blender,ai,ps,pr&theme=dark" height="40" style="max-width: 100%; height: auto; max-height: 40px;" />
+</picture>
+<picture>
 <img src="https://img.shields.io/badge/DaVinci_Resolve-0d9488?style=flat&logo=davinciresolve&logoColor=white" height="26" />
+</picture>
+<picture>
 <img src="https://img.shields.io/badge/Ableton_Live-161b22?style=flat&logo=abletonlive&logoColor=white" height="26" />
+</picture>
+<picture>
 <img src="https://img.shields.io/badge/Wear_OS_(WFF)-6d28d9?style=flat&logo=wearos&logoColor=white" height="26" />
+</picture>
 </td>
 </tr>
 <tr>
 <td align="right"><strong>Hardware & OS</strong></td>
 <td>
+<picture>
 <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,windows,linux&theme=dark" height="40" style="max-width: 100%; height: auto; max-height: 40px;" />
+</picture>
+<picture>
 <img src="https://img.shields.io/badge/ESP32_/_ESP8266-0f766e?style=flat&logo=espressif&logoColor=white" height="26" />
+</picture>
+<picture>
 <img src="https://img.shields.io/badge/WLED-7c3aed?style=flat&logoColor=white" height="26" />
+</picture>
+<picture>
 <img src="https://img.shields.io/badge/Resin_%26_FDM_3D-1e293b?style=flat&logo=blender&logoColor=white" height="26" />
+</picture>
 </td>
 </tr>
 </tbody>
@@ -67,7 +97,7 @@
 
 
 ​<div align="center" dir="auto">
-<h3>📦 Featured Projects</h3>
+<p><b><font size="4">📦 Featured Projects</font></b></p>
 <table>
 <tbody>
 <tr>
@@ -76,16 +106,16 @@
 
 Offline-first Kotlin & Compose Multiplatform routine planner with real-time curve tracking and quest workflows.
 
-<img src="https://img.shields.io/github/stars/alvin-feitsma/Eventually?style=flat-square&labelColor=0d1117&color=0f766e" />
-<img src="https://img.shields.io/badge/Kotlin_Multiplatform-7c3aed?style=flat-square&labelColor=0d1117" />
+<picture><img src="https://img.shields.io/github/stars/alvin-feitsma/Eventually?style=flat-square&labelColor=0d1117&color=0f766e" /></picture>
+<picture><img src="https://img.shields.io/badge/Kotlin_Multiplatform-7c3aed?style=flat-square&labelColor=0d1117" /></picture>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/alvin-feitsma/Bladebattle-v2"><b>🛹 BladeBattle v2</b></a>
 
 Aggressive inline skating trick and combo generator with a neumorphic UI and cross-platform architecture.
 
-<img src="https://img.shields.io/github/stars/alvin-feitsma/Bladebattle-v2?style=flat-square&labelColor=0d1117&color=0f766e" />
-<img src="https://img.shields.io/badge/Kotlin_/_TypeScript-7c3aed?style=flat-square&labelColor=0d1117" />
+<picture><img src="https://img.shields.io/github/stars/alvin-feitsma/Bladebattle-v2?style=flat-square&labelColor=0d1117&color=0f766e" /></picture>
+<picture><img src="https://img.shields.io/badge/Kotlin_/_TypeScript-7c3aed?style=flat-square&labelColor=0d1117" /></picture>
 </td>
 </tr>
 <tr>
@@ -94,16 +124,16 @@ Aggressive inline skating trick and combo generator with a neumorphic UI and cro
 
 Standalone voiceover DAW and native C++ / JUCE desktop engine with local ONNX Runtime voice conversion.
 
-<img src="https://img.shields.io/github/stars/alvin-feitsma/LiveVO?style=flat-square&labelColor=0d1117&color=0f766e" />
-<img src="https://img.shields.io/badge/C++_%2F_JUCE-0d9488?style=flat-square&labelColor=0d1117" />
+<picture><img src="https://img.shields.io/github/stars/alvin-feitsma/LiveVO?style=flat-square&labelColor=0d1117&color=0f766e" /></picture>
+<picture><img src="https://img.shields.io/badge/C++_%2F_JUCE-0d9488?style=flat-square&labelColor=0d1117" /></picture>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/alvin-feitsma/SpeedEditor-HID"><b>🎛️ SpeedEditor-HID</b></a>
 
 Rust HID preset parser and shortcut mapper translating DaVinci Resolve Speed Editor inputs to OS commands.
 
-<img src="https://img.shields.io/github/stars/alvin-feitsma/SpeedEditor-HID?style=flat-square&labelColor=0d1117&color=0f766e" />
-<img src="https://img.shields.io/badge/Rust-6d28d9?style=flat-square&labelColor=0d1117" />
+<picture><img src="https://img.shields.io/github/stars/alvin-feitsma/SpeedEditor-HID?style=flat-square&labelColor=0d1117&color=0f766e" /></picture>
+<picture><img src="https://img.shields.io/badge/Rust-6d28d9?style=flat-square&labelColor=0d1117" /></picture>
 </td>
 </tr>
 <tr>
@@ -112,16 +142,16 @@ Rust HID preset parser and shortcut mapper translating DaVinci Resolve Speed Edi
 
 Web-based network monitor firmware for ESP8266 using LittleFS, ArduinoJson, and embedded web server.
 
-<img src="https://img.shields.io/github/stars/alvin-feitsma/ESP-NetMonitor?style=flat-square&labelColor=0d1117&color=0f766e" />
-<img src="https://img.shields.io/badge/ESP8266_%2F_C++-0d9488?style=flat-square&labelColor=0d1117" />
+<picture><img src="https://img.shields.io/github/stars/alvin-feitsma/ESP-NetMonitor?style=flat-square&labelColor=0d1117&color=0f766e" /></picture>
+<picture><img src="https://img.shields.io/badge/ESP8266_%2F_C++-0d9488?style=flat-square&labelColor=0d1117" /></picture>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/alvin-feitsma/DUB-TV"><b>🎬 DUB TV</b></a>
 
 Client-side React & TypeScript video dubbing studio with waveform cue sync and .ogv to .mp4 transcoding.
 
-<img src="https://img.shields.io/github/stars/alvin-feitsma/DUB-TV?style=flat-square&labelColor=0d1117&color=0f766e" />
-<img src="https://img.shields.io/badge/TypeScript-7c3aed?style=flat-square&labelColor=0d1117" />
+<picture><img src="https://img.shields.io/github/stars/alvin-feitsma/DUB-TV?style=flat-square&labelColor=0d1117&color=0f766e" /></picture>
+<picture><img src="https://img.shields.io/badge/TypeScript-7c3aed?style=flat-square&labelColor=0d1117" /></picture>
 </td>
 </tr>
 </tbody>
@@ -130,14 +160,16 @@ Client-side React & TypeScript video dubbing studio with waveform cue sync and .
 
 
 ​<div align="center" dir="auto">
-<h3>📈 GitHub Metrics</h3>
-<a target="_blank" rel="noopener noreferrer" href="/alvin-feitsma/alvin-feitsma/blob/main/github-metrics.svg">
-<img src="/alvin-feitsma/alvin-feitsma/raw/main/github-metrics.svg" alt="alvin-feitsma's GitHub metrics — activity, contributions and top languages" width="540" style="max-width: 100%;" />
-</a>
+<p><b><font size="4">📈 GitHub Metrics</font></b></p>
+<picture>
+<img src="./github-metrics.svg" alt="alvin-feitsma's GitHub metrics — activity, contributions and top languages" width="540" style="max-width: 100%;" />
+</picture>
 <p dir="auto"><sub>Auto-generated hourly as a static SVG — no rate-limited external stat cards.</sub></p>
 </div>
 
 
 ​<p dir="auto">
+<picture>
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,25:5b21b6,65:0f766e,100:0d1117&height=120&section=footer" width="100%" style="max-width: 100%;" />
+</picture>
 </p>
