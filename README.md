@@ -10,13 +10,17 @@
 <img src="https://komarev.com/ghpvc/?username=alvin-feitsma&style=flat-square&labelColor=0d1117&color=0d9488&label=Visitors" />
 </p>
 <p dir="auto">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=2DD4BF&center=true&vCenter=true&width=650&height=30&lines=Building+offline-first+Kotlin+Multiplatform+apps;Crafting+native+C%2B%2B+%2F+JUCE+%26+ONNX+audio+tools;Designing+ESP32%2FESP8266+hardware+%26+3D-printed+gear" alt="Typing SVG" />
+<picture>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=500&color=2DD4BF&center=true&vCenter=true&width=650&height=30&lines=Building+offline-first+Kotlin+Multiplatform+apps;Crafting+native+C%2B%2B+%2F+JUCE+%26+ONNX+audio+tools;Designing+ESP32%2FESP8266+hardware+%26+3D-printed+gear" alt="Typing SVG" />
+</picture>
 </p>
 </div>
 
 
 ​<div align="center" dir="auto">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3500&pause=10000&color=E6EDF3&center=true&vCenter=true&multiline=true&repeat=false&width=780&height=175&lines=Alias%3A+Alu+%C2%B7+AF+Visuals;Focus%3A+Cross-Platform+Apps+%C2%B7+Native+Audio+%26+DSP+%C2%B7+Embedded+Hardware;Building%3A+Local-first+tools+%C2%B7+Kotlin+Multiplatform+%C2%B7+Custom+controllers;Craft%3A+2D%2F3D+Design+%C2%B7+Resin+%26+FDM+Printing+%C2%B7+Music+Production;Runtime%3A+Kotlin+%C2%B7+C%2B%2B+%C2%B7+Rust+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+ESP32%2FESP8266" alt="Profile Overview Typing SVG" />
+<picture>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=1800&pause=0&color=E6EDF3&center=true&vCenter=true&multiline=true&repeat=false&width=780&height=175&lines=Alias%3A+Alu+%C2%B7+AF+Visuals;Focus%3A+Cross-Platform+Apps+%C2%B7+Native+Audio+%26+DSP+%C2%B7+Embedded+Hardware;Building%3A+Local-first+tools+%C2%B7+Kotlin+Multiplatform+%C2%B7+Custom+controllers;Craft%3A+2D%2F3D+Design+%C2%B7+Resin+%26+FDM+Printing+%C2%B7+Music+Production;Runtime%3A+Kotlin+%C2%B7+C%2B%2B+%C2%B7+Rust+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+ESP32%2FESP8266" alt="Profile Overview Typing SVG" />
+</picture>
 </div>
 
 
