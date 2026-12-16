@@ -1,6 +1,6 @@
 <div align="center" dir="auto">
   <picture>
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,35:0f766e,75:5b21b6,100:7c3aed&height=200&section=header&text=Alvin%20Feitsma&fontSize=64&fontColor=e6edf3&fontAlignY=36&desc=Creative%20Product%20Developer%20%C2%B7%202D%2F3D%20Designer%20%C2%B7%20Technical%20Specialist&descSize=16&descAlignY=56&descColor=cbd5e1&animation=scaleIn" width="100%" style="max-width: 100%;" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,35:0f766e,75:5b21b6,100:7c3aed&height=200&section=header&text=Alvin%20Feitsma&fontSize=64&fontColor=e6edf3&fontAlignY=36&desc=Creative%20Product%20Developer%20%C2%B7%202D%2F3D%20Designer%20%C2%B7%20Technical%20Specialist&descSize=16&descAlignY=56&descColor=cbd5e1&animation=scaleIn" width="100%" />
   </picture>
   <p dir="auto">
     <a href="https://github.com/alvin-feitsma?tab=repositories">
@@ -36,7 +36,7 @@
         <td align="right" width="140"><strong>Languages</strong></td>
         <td align="center">
           <picture>
-            <img src="https://skillicons.dev/icons?i=kotlin,cpp,rust,ts,js,py,java,cs&theme=dark" height="40" style="max-width: 100%; height: auto; max-height: 40px;" />
+            <img src="https://skillicons.dev/icons?i=kotlin,cpp,rust,ts,js,py,java,cs&theme=dark" height="40" />
           </picture>
         </td>
       </tr>
@@ -44,7 +44,7 @@
         <td align="right"><strong>Frameworks</strong></td>
         <td align="center">
           <picture>
-            <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express&theme=dark" height="40" style="max-width: 100%; height: auto; max-height: 40px;" />
+            <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express&theme=dark" height="40" />
           </picture>
           <picture>
             <img src="https://img.shields.io/badge/Kotlin_Multiplatform-7c3aed?style=flat&logo=kotlin&logoColor=white" height="26" />
@@ -61,7 +61,7 @@
         <td align="right"><strong>Design &amp; Audio</strong></td>
         <td align="center">
           <picture>
-            <img src="https://skillicons.dev/icons?i=blender,ai,ps,pr&theme=dark" height="40" style="max-width: 100%; height: auto; max-height: 40px;" />
+            <img src="https://skillicons.dev/icons?i=blender,ai,ps,pr&theme=dark" height="40" />
           </picture>
           <picture>
             <img src="https://img.shields.io/badge/DaVinci_Resolve-0d9488?style=flat&logo=davinciresolve&logoColor=white" height="26" />
@@ -78,7 +78,7 @@
         <td align="right"><strong>Hardware &amp; OS</strong></td>
         <td align="center">
           <picture>
-            <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,windows,linux&theme=dark" height="40" style="max-width: 100%; height: auto; max-height: 40px;" />
+            <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,windows,linux&theme=dark" height="40" />
           </picture>
           <picture>
             <img src="https://img.shields.io/badge/ESP32_/_ESP8266-0f766e?style=flat&logo=espressif&logoColor=white" height="26" />
@@ -149,27 +149,23 @@
 
 <div align="center" dir="auto">
   <p><b><font size="4">📈 GitHub Metrics</font></b></p>
-  <p align="center">
-    <picture>
-      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=1800&pause=500&color=2DD4BF&center=true&vCenter=true&width=720&height=28&lines=SYSTEM+TELEMETRY+%C2%B7+LOCAL+SVG+SNAPSHOT+%C2%B7+HOURLY+SYNC;TEAL+%26+PURPLE+PIPELINE+%C2%B7+ACTIVE+BUILDS+ONLINE" alt="Metrics Loop Header" />
-    </picture>
-  </p>
-  <p align="center">
-    <picture>
-      <img src="./github-metrics.svg" alt="alvin-feitsma's GitHub metrics" width="100%" style="max-width: 100%;" />
-    </picture>
-  </p>
-  <p align="center">
-    <picture>
-      <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=alvin-feitsma&bg_color=0d1117&color=2dd4bf&line=2dd4bf&point=a855f7&area=true&area_color=7c3aed&hide_border=false&border_color=30363d&radius=12&custom_title=Contribution%20Pulse" alt="Contribution Activity Graph" width="100%" style="max-width: 100%;" />
-    </picture>
-  </p>
+  <picture>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=1800&pause=400&color=2DD4BF&center=true&vCenter=true&width=720&height=28&lines=SYSTEM+TELEMETRY+%C2%B7+LOCAL+SVG+SNAPSHOT+%C2%B7+HOURLY+SYNC;TEAL+%26+PURPLE+PIPELINE+%C2%B7+ACTIVE+BUILDS+ONLINE" alt="Metrics Loop Header" />
+  </picture>
+  <br><br>
+  <picture>
+    <img src="./github-metrics.svg" alt="alvin-feitsma's GitHub metrics" width="100%" />
+  </picture>
+  <br><br>
+  <picture>
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=alvin-feitsma&bg_color=0d1117&color=2dd4bf&line=2dd4bf&point=a855f7&area=true&area_color=7c3aed&hide_border=false&border_color=30363d&radius=12&custom_title=Contribution%20Pulse" alt="Contribution Activity Graph" width="100%" />
+  </picture>
   <p dir="auto"><sub>Auto-generated hourly as a static SVG — no rate-limited external stat cards.</sub></p>
 </div>
 <br>
 
 <p dir="auto">
   <picture>
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,25:5b21b6,65:0f766e,100:0d1117&height=120&section=footer" width="100%" style="max-width: 100%;" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,25:5b21b6,65:0f766e,100:0d1117&height=120&section=footer" width="100%" />
   </picture>
 </p>
