@@ -13,13 +13,87 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      # Animated 3D contribution calendar (uses METRICS_TOKEN for private repo contributions)
+      # 1. Generate custom teal & purple animated 3D contribution SVG
       - uses: yoshi389111/github-profile-3d-contrib@latest
         env:
           GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/3d-settings.json
 
-      # Metrics SVG with deep language analysis across repositories
+      # 2. Expand the 3D SVG legend to show top 8 languages (including private repos)
+      - name: Expand Languages in 3D SVG
+        env:
+          GH_TOKEN: ${{ secrets.METRICS_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+        run: |
+          python3 - << 'EOF'
+          import os, re, json, urllib.request
+
+          token = os.environ["GH_TOKEN"]
+          user = os.environ["USERNAME"]
+          svg_path = "profile-3d-contrib/profile-teal-purple-animate.svg"
+
+          query = """
+          query($login: String!) {
+            user(login: $login) {
+              repositories(first: 100, ownerAffiliations: [OWNER], isFork: false) {
+                nodes {
+                  languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
+                    edges {
+                      size
+                      node { name color }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          """
+          req = urllib.request.Request(
+              "https://api.github.com/graphql",
+              data=json.dumps({"query": query, "variables": {"login": user}}).encode(),
+              headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"}
+          )
+          data = json.loads(urllib.request.urlopen(req).read().decode())
+
+          totals = {}
+          colors = {}
+          for repo in data["data"]["user"]["repositories"]["nodes"]:
+              for edge in repo["languages"]["edges"]:
+                  name = edge["node"]["name"]
+                  totals[name] = totals.get(name, 0) + edge["size"]
+                  colors[name] = edge["node"]["color"] or "#2dd4bf"
+
+          total_bytes = sum(totals.values()) or 1
+          top_langs = sorted(totals.items(), key=lambda x: x[1], reverse=True)[:8]
+
+          with open(svg_path, "r", encoding="utf-8") as f:
+              svg = f.read()
+
+          # Locate the existing language legend group (starts near x="370" y="450" in standard 1280x850 viewBox)
+          pattern = re.compile(r'(<g transform="translate\(370,\s*450\)">)(.*?)(</g>)', re.DOTALL)
+          match = pattern.search(svg)
+          if match:
+              items = []
+              for idx, (lang, size) in enumerate(top_langs):
+                  col = idx // 4
+                  row = idx % 4
+                  x = col * 195
+                  y = row * 28
+                  pct = (size / total_bytes) * 100
+                  color = colors[lang]
+                  items.append(
+                      f'<rect x="{x}" y="{y}" width="12" height="12" rx="3" fill="{color}"/>'
+                      f'<text x="{x + 18}" y="{y + 10}" fill="#e6edf3" font-size="13" font-family="sans-serif">'
+                      f'{lang} ({pct:.1f}%)</text>'
+                  )
+              new_group = f'<g transform="translate(350, 445)">' + "".join(items) + "</g>"
+              svg = svg[:match.start()] + new_group + svg[match.end():]
+              with open(svg_path, "w", encoding="utf-8") as f:
+                  f.write(svg)
+          EOF
+
+      # 3. Generate detailed metrics SVG
       - uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.METRICS_TOKEN }}
@@ -36,8 +110,6 @@ jobs:
           plugin_languages_sections: most-used
           plugin_languages_indepth: yes
           plugin_languages_details: percentage, bytes-size
-          # Add any specific private repos comma-separated if needed, e.g.:
-          # plugin_languages_indepth_custom: alvin-feitsma/your-cpp-repo, alvin-feitsma/your-kotlin-repo
           plugin_habits: yes
           plugin_habits_from: 200
           plugin_habits_days: 14
@@ -53,7 +125,7 @@ jobs:
               color: #2dd4bf !important;
             }
 
-      # Rebase over any commit made by lowlighter/metrics, then push 3D SVGs
+      # 4. Rebase over lowlighter/metrics commit and push custom 3D SVG
       - name: Commit & Push Metrics
         run: |
           git config user.name "github-actions[bot]"
