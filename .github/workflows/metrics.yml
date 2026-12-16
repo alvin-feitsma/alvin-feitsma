@@ -16,12 +16,12 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN }}
           filename: github-metrics.svg
 
-          # Base layout & dark theme
+          # Base layout & dark theme (header placed cleanly at top)
           base: header, activity, community, repositories, metadata
           config_timezone: Europe/Amsterdam
           config_twemoji: yes
           config_display: large
-          config_order: header, isocalendar, languages, habits, activity
+          config_order: header, base.activity, base.community, base.repositories, isocalendar, languages, habits, activity
 
           # Isometric 3D contribution calendar
           plugin_isocalendar: yes
@@ -48,17 +48,37 @@ jobs:
           plugin_activity_filter: all
           plugin_activity_visibility: public
 
-          # Custom styling to match a dark teal & purple profile
+          # Animated dark teal & purple card styling
           extras_css: |
             svg {
-              background-color: #0d1117;
-              border: 1px solid #30363d;
-              border-radius: 10px;
+              background: linear-gradient(145deg, #0d1117 0%, #111827 100%);
+              border: 1px solid #2dd4bf33;
+              border-radius: 14px;
+              box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
             }
             h2, .h2 {
               color: #2dd4bf !important;
+              letter-spacing: 0.3px;
+            }
+            @keyframes barGlow {
+              0%, 100% { filter: drop-shadow(0 0 2px rgba(45, 212, 191, 0.2)); }
+              50% { filter: drop-shadow(0 0 7px rgba(168, 85, 247, 0.55)); }
+            }
+            .calendar {
+              animation: barGlow 4s ease-in-out infinite;
             }
             .calendar .day[fill="#9be9a8"] { fill: #115e59; }
             .calendar .day[fill="#40c463"] { fill: #0d9488; }
             .calendar .day[fill="#30a14e"] { fill: #7c3aed; }
             .calendar .day[fill="#216e39"] { fill: #a855f7; }
+            @keyframes fadeSlide {
+              from { opacity: 0; transform: translateY(6px); }
+              to { opacity: 1; transform: translateY(0); }
+            }
+            section {
+              animation: fadeSlide 0.8s ease-out forwards;
+            }
+            .progress {
+              rx: 6px;
+              ry: 6px;
+            }
