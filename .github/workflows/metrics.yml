@@ -19,7 +19,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
-      # Detailed metrics SVG (auto-commits github-metrics.svg to main)
+            # Detailed metrics SVG (auto-commits github-metrics.svg to main)
       - uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.METRICS_TOKEN }}
@@ -37,6 +37,8 @@ jobs:
           plugin_languages_sections: most-used
           plugin_languages_indepth: yes
           plugin_languages_details: percentage, bytes-size
+          # Optional: add specific private repos comma-separated if needed, e.g.:
+          # plugin_languages_indepth_custom: alvin-feitsma/your-cpp-repo, alvin-feitsma/your-kotlin-repo
           plugin_habits: yes
           plugin_habits_from: 200
           plugin_habits_days: 14
@@ -55,7 +57,7 @@ jobs:
             .calendar .day[fill="#40c463"] { fill: #0d9488; }
             .calendar .day[fill="#30a14e"] { fill: #7c3aed; }
             .calendar .day[fill="#216e39"] { fill: #a855f7; }
-
+            
       # Pull lowlighter/metrics commit first, then push 3D contribution SVGs
       - name: Commit & Push Metrics
         run: |
