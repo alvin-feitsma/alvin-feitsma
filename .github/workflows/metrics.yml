@@ -6,17 +6,26 @@ on:
   workflow_dispatch:     # Allows manual trigger from the Actions tab
 
 jobs:
-  github-metrics:
+  build:
     runs-on: ubuntu-latest
     permissions:
       contents: write
     steps:
+      - uses: actions/checkout@v4
+
+      # Generate animated 3D contribution calendar SVG (including private contributions via METRICS_TOKEN)
+      - uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      # Generate detailed metrics SVG including private repositories & deep language scan
       - uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           filename: github-metrics.svg
 
-          # Include private & owned repositories (requires `repo` scope on METRICS_TOKEN)
+          # Include private, owned, collaborator, and org repositories (requires `repo` scope on METRICS_TOKEN)
           repositories_affiliations: owner, collaborator, organization_member
 
           # Base layout & dark theme
@@ -61,3 +70,12 @@ jobs:
             .calendar .day[fill="#40c463"] { fill: #0d9488; }
             .calendar .day[fill="#30a14e"] { fill: #7c3aed; }
             .calendar .day[fill="#216e39"] { fill: #a855f7; }
+
+      # Commit updated SVG files back to the repository
+      - name: Commit & Push Metrics
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -A
+          git commit -m "Update daily GitHub metrics" || exit 0
+          git push
