@@ -160,7 +160,6 @@
   <picture>
     <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=alvin-feitsma&bg_color=0d1117&color=2dd4bf&line=2dd4bf&point=a855f7&area=true&area_color=7c3aed&hide_border=false&border_color=30363d&radius=12&custom_title=Contribution%20Pulse" alt="Contribution Activity Graph" width="100%" />
   </picture>
-  <p dir="auto"><sub>Auto-generated hourly as a static SVG — no rate-limited external stat cards.</sub></p>
 </div>
 <br>
 
