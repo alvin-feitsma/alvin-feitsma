@@ -189,7 +189,7 @@ cols = 3
 col_width = 285
 row_height = 24
 legend_start_x = 36
-legend_start_y = 355
+legend_start_y = 395
 
 for idx, (lang, byte_size) in enumerate(sorted_langs):
     col = idx % cols
