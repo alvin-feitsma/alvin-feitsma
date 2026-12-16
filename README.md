@@ -146,15 +146,14 @@
   </table>
 </div>
 <br>
-
 <div align="center" dir="auto">
   <p><b><font size="4">📈 GitHub Metrics</font></b></p>
   <picture>
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=1600&pause=300&color=2DD4BF&center=true&vCenter=true&width=400&height=28&lines=SYSTEM+TELEMETRY+%C2%B7+3D+ACTIVITY;TEAL+%26+PURPLE+%C2%B7+DAILY+17%3A00+CET" alt="Metrics Loop Header" />
   </picture>
   <br><br>
-    <picture>
-    <img src="./profile-3d-contrib/profile-teal-purple-animate.svg" alt="Animated 3D Contributions" width="100%" />
+  <picture>
+    <img src="./profile-3d-contrib/profile-3d-custom.svg" alt="Custom Animated 3D Contributions & All Languages" width="100%" />
   </picture>
   <br><br>
   <picture>
@@ -164,7 +163,7 @@
   <picture>
     <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=alvin-feitsma&bg_color=0d1117&color=2dd4bf&line=2dd4bf&point=a855f7&area=true&area_color=7c3aed&hide_border=false&border_color=30363d&radius=12&custom_title=Contribution%20Pulse" alt="Contribution Activity Graph" width="100%" />
   </picture>
-<br>
+</div>
 
 <p dir="auto">
   <picture>
