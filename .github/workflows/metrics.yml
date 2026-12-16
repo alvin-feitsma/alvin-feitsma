@@ -2,8 +2,8 @@ name: GitHub Metrics
 
 on:
   schedule:
-    - cron: "0 * * * *" # Runs every hour
-  workflow_dispatch:    # Allows manual trigger from the Actions tab
+    - cron: "0 16 * * *" # Runs daily at 17:00 CET (16:00 UTC)
+  workflow_dispatch:     # Allows manual trigger from the Actions tab
 
 jobs:
   github-metrics:
