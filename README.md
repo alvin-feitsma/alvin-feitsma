@@ -157,25 +157,18 @@
     <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="Animated 3D Contributions" width="100%" />
   </picture>
   <br><br>
-  <table width="100%">
-    <tbody>
-      <tr>
-        <td width="50%" align="center">
-          <picture>
-            <img src="https://github-readme-stats.vercel.app/api?username=alvin-feitsma&show_icons=true&bg_color=0d1117&title_color=2dd4bf&icon_color=a855f7&text_color=e6edf3&border_color=30363d&border_radius=12&hide_rank=false" alt="GitHub Stats" width="100%" />
-          </picture>
-        </td>
-        <td width="50%" align="center">
-          <picture>
-            <img src="https://streak-stats.demolab.com?user=alvin-feitsma&theme=dark&background=0d1117&border=30363d&stroke=30363d&ring=2dd4bf&fire=a855f7&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=2dd4bf&sideLabels=a855f7&dates=8b949e&border_radius=12" alt="GitHub Streak" width="100%" />
-          </picture>
-        </td>
-      </tr>
-    </tbody>
-  </table>
-  <br>
+  <picture>
+    <img src="./github-metrics.svg" alt="alvin-feitsma's GitHub metrics" />
+  </picture>
+  <br><br>
   <picture>
     <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=alvin-feitsma&bg_color=0d1117&color=2dd4bf&line=2dd4bf&point=a855f7&area=true&area_color=7c3aed&hide_border=false&border_color=30363d&radius=12&custom_title=Contribution%20Pulse" alt="Contribution Activity Graph" width="100%" />
   </picture>
-  <p dir="auto"><sub>3D isometric graph synced daily at 17:00 CET via GitHub Actions.</sub></p>
 </div>
+<br>
+
+<p dir="auto">
+  <picture>
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,25:5b21b6,65:0f766e,100:0d1117&height=120&section=footer" width="100%" />
+  </picture>
+</p>
