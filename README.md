@@ -149,24 +149,21 @@
 
 <div align="center" dir="auto">
   <p><b><font size="4">📈 GitHub Metrics</font></b></p>
-  <table width="100%">
-    <tbody>
-      <tr>
-        <td align="center">
-          <picture>
-            <img src="./github-metrics.svg" alt="alvin-feitsma's GitHub metrics" width="100%" style="max-width: 100%;" />
-          </picture>
-        </td>
-      </tr>
-      <tr>
-        <td align="center">
-          <picture>
-            <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=alvin-feitsma&bg_color=0d1117&color=2dd4bf&line=2dd4bf&point=a855f7&area=true&area_color=7c3aed&hide_border=false&border_color=30363d&radius=12&custom_title=Contribution%20Pulse" alt="Contribution Activity Graph" width="100%" style="max-width: 100%;" />
-          </picture>
-        </td>
-      </tr>
-    </tbody>
-  </table>
+  <p align="center">
+    <picture>
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=1800&pause=500&color=2DD4BF&center=true&vCenter=true&width=720&height=28&lines=SYSTEM+TELEMETRY+%C2%B7+LOCAL+SVG+SNAPSHOT+%C2%B7+HOURLY+SYNC;TEAL+%26+PURPLE+PIPELINE+%C2%B7+ACTIVE+BUILDS+ONLINE" alt="Metrics Loop Header" />
+    </picture>
+  </p>
+  <p align="center">
+    <picture>
+      <img src="./github-metrics.svg" alt="alvin-feitsma's GitHub metrics" width="100%" style="max-width: 100%;" />
+    </picture>
+  </p>
+  <p align="center">
+    <picture>
+      <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=alvin-feitsma&bg_color=0d1117&color=2dd4bf&line=2dd4bf&point=a855f7&area=true&area_color=7c3aed&hide_border=false&border_color=30363d&radius=12&custom_title=Contribution%20Pulse" alt="Contribution Activity Graph" width="100%" style="max-width: 100%;" />
+    </picture>
+  </p>
   <p dir="auto"><sub>Auto-generated hourly as a static SVG — no rate-limited external stat cards.</sub></p>
 </div>
 <br>
