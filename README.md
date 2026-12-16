@@ -15,7 +15,7 @@
   </p>
   <p dir="auto">
     <picture>
-      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=2DD4BF&center=true&vCenter=true&width=650&height=30&lines=Building+offline-first+Kotlin+Multiplatform+apps;Crafting+native+C%2B%2B+%2F+JUCE+%26+ONNX+audio+tools;Designing+ESP32%2FESP8266+hardware+%26+3D-printed+gear" alt="Typing SVG" />
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2400&pause=400&color=2DD4BF&center=true&vCenter=true&width=720&height=30&lines=Building+offline-first+Kotlin+Multiplatform+apps;Crafting+native+C%2B%2B+%2F+JUCE+%26+ONNX+audio+tools;Designing+ESP32%2FESP8266+hardware+%26+3D-printed+gear" alt="Typing SVG" />
     </picture>
   </p>
 </div>
@@ -23,18 +23,18 @@
 
 <div align="center" dir="auto">
   <picture>
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=1800&pause=0&color=E6EDF3&center=true&vCenter=false&multiline=true&repeat=false&width=780&height=175&lines=Alias%3A+Alu+%C2%B7+AF+Visuals;Focus%3A+Cross-Platform+Apps+%C2%B7+Native+Audio+%26+DSP+%C2%B7+Embedded+Hardware;Building%3A+Local-first+tools+%C2%B7+Kotlin+Multiplatform+apps+%C2%B7+Custom+controllers;Craft%3A+2D%2F3D+Design+%C2%B7+Resin+%26+FDM+Printing+%C2%B7+Music+Production;Runtime%3A+Kotlin+%C2%B7+C%2B%2B+%C2%B7+Rust+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+ESP32%2FESP8266" alt="About Alvin Feitsma" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=1600&pause=0&color=E6EDF3&center=true&vCenter=false&multiline=true&repeat=false&width=820&height=175&lines=Alias%3A+Alu+%C2%B7+AF+Visuals;Focus%3A+Cross-Platform+Apps+%C2%B7+Native+Audio+%26+DSP+%C2%B7+Embedded+Hardware;Building%3A+Local-first+tools+%C2%B7+Kotlin+Multiplatform+apps+%C2%B7+Custom+controllers;Craft%3A+2D%2F3D+Design+%C2%B7+Resin+%26+FDM+Printing+%C2%B7+Music+Production;Runtime%3A+Kotlin+%C2%B7+C%2B%2B+%C2%B7+Rust+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+ESP32%2FESP8266" alt="About Alvin Feitsma" />
   </picture>
 </div>
 <br>
 
 <div align="center" dir="auto">
   <p><b><font size="4">🧩 Tech Stack</font></b></p>
-  <table>
+  <table width="100%">
     <tbody>
       <tr>
-        <td align="right" width="130"><strong>Languages</strong></td>
-        <td>
+        <td align="right" width="140"><strong>Languages</strong></td>
+        <td align="center">
           <picture>
             <img src="https://skillicons.dev/icons?i=kotlin,cpp,rust,ts,js,py,java,cs&theme=dark" height="40" style="max-width: 100%; height: auto; max-height: 40px;" />
           </picture>
@@ -42,7 +42,7 @@
       </tr>
       <tr>
         <td align="right"><strong>Frameworks</strong></td>
-        <td>
+        <td align="center">
           <picture>
             <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express&theme=dark" height="40" style="max-width: 100%; height: auto; max-height: 40px;" />
           </picture>
@@ -59,7 +59,7 @@
       </tr>
       <tr>
         <td align="right"><strong>Design &amp; Audio</strong></td>
-        <td>
+        <td align="center">
           <picture>
             <img src="https://skillicons.dev/icons?i=blender,ai,ps,pr&theme=dark" height="40" style="max-width: 100%; height: auto; max-height: 40px;" />
           </picture>
@@ -76,7 +76,7 @@
       </tr>
       <tr>
         <td align="right"><strong>Hardware &amp; OS</strong></td>
-        <td>
+        <td align="center">
           <picture>
             <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,windows,linux&theme=dark" height="40" style="max-width: 100%; height: auto; max-height: 40px;" />
           </picture>
@@ -84,7 +84,7 @@
             <img src="https://img.shields.io/badge/ESP32_/_ESP8266-0f766e?style=flat&logo=espressif&logoColor=white" height="26" />
           </picture>
           <picture>
-            <img src="https://img.shields.io/badge/WLED-7c3aed?style=flat&logoColor=white" height="26" />
+            <img src="https://img.shields.io/badge/WLED-7c3aed?style=flat&logo=wled&logoColor=white" height="26" />
           </picture>
           <picture>
             <img src="https://img.shields.io/badge/Resin_%26_FDM_3D-1e293b?style=flat&logo=blender&logoColor=white" height="26" />
@@ -149,13 +149,24 @@
 
 <div align="center" dir="auto">
   <p><b><font size="4">📈 GitHub Metrics</font></b></p>
-  <picture>
-    <img src="./github-metrics.svg" alt="alvin-feitsma's GitHub metrics" width="100%" style="max-width: 100%;" />
-  </picture>
-  <br><br>
-  <picture>
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=alvin-feitsma&bg_color=0d1117&color=2dd4bf&line=2dd4bf&point=a855f7&area=true&area_color=7c3aed&hide_border=false&border_color=30363d&radius=12&custom_title=Contribution%20Pulse" alt="Contribution Activity Graph" width="100%" style="max-width: 100%;" />
-  </picture>
+  <table width="100%">
+    <tbody>
+      <tr>
+        <td align="center">
+          <picture>
+            <img src="./github-metrics.svg" alt="alvin-feitsma's GitHub metrics" width="100%" style="max-width: 100%;" />
+          </picture>
+        </td>
+      </tr>
+      <tr>
+        <td align="center">
+          <picture>
+            <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=alvin-feitsma&bg_color=0d1117&color=2dd4bf&line=2dd4bf&point=a855f7&area=true&area_color=7c3aed&hide_border=false&border_color=30363d&radius=12&custom_title=Contribution%20Pulse" alt="Contribution Activity Graph" width="100%" style="max-width: 100%;" />
+          </picture>
+        </td>
+      </tr>
+    </tbody>
+  </table>
   <p dir="auto"><sub>Auto-generated hourly as a static SVG — no rate-limited external stat cards.</sub></p>
 </div>
 <br>
