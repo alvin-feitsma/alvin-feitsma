@@ -108,44 +108,40 @@
           <picture><img src="https://img.shields.io/badge/Python_%2F_HTML-7c3aed?style=flat-square&labelColor=0d1117" /></picture>
         </td>
         <td width="50%" valign="top">
-          <a href="https://github.com/alvin-feitsma"><b>⏱️ Eventually</b></a><br>
+          <b>⏱️ Eventually</b><br>
           Offline-first Kotlin &amp; Compose Multiplatform routine planner with real-time curve tracking and quest workflows.<br>
-          <picture><img src="https://img.shields.io/badge/Status-In_Development-0f766e?style=flat-square&labelColor=0d1117" /></picture>
-          <picture><img src="https://img.shields.io/badge/Kotlin_Multiplatform-7c3aed?style=flat-square&labelColor=0d1117" /></picture>
+          <code>Private (In Development)</code> · <code>Kotlin Multiplatform</code>
         </td>
       </tr>
       <tr>
         <td width="50%" valign="top">
-          <a href="https://github.com/alvin-feitsma"><b>🛹 BladeBattle v2</b></a><br>
+          <b>🛹 BladeBattle v2</b><br>
           Aggressive inline skating trick and combo generator with a neumorphic UI and cross-platform architecture.<br>
-          <picture><img src="https://img.shields.io/badge/Status-Active-0f766e?style=flat-square&labelColor=0d1117" /></picture>
-          <picture><img src="https://img.shields.io/badge/Kotlin_/_TypeScript-7c3aed?style=flat-square&labelColor=0d1117" /></picture>
+          <code>Private (In Development)</code> · <code>Kotlin / TypeScript</code>
         </td>
         <td width="50%" valign="top">
-          <a href="https://github.com/alvin-feitsma"><b>🎙️ LiveVO</b></a><br>
+          <b>🎙️ LiveVO</b><br>
           Standalone voiceover DAW and native C++ / JUCE desktop engine with local ONNX Runtime voice conversion.<br>
-          <picture><img src="https://img.shields.io/badge/Status-In_Development-0d9488?style=flat-square&labelColor=0d1117" /></picture>
-          <picture><img src="https://img.shields.io/badge/C++_%2F_JUCE-6d28d9?style=flat-square&labelColor=0d1117" /></picture>
+          <code>Private (In Development)</code> · <code>C++ / JUCE</code>
         </td>
       </tr>
       <tr>
         <td width="50%" valign="top">
-          <a href="https://github.com/alvin-feitsma"><b>🎛️ SpeedEditor-HID</b></a><br>
+          <b>🎛️ SpeedEditor-HID</b><br>
           Rust HID preset parser and shortcut mapper translating DaVinci Resolve Speed Editor inputs to OS commands.<br>
-          <picture><img src="https://img.shields.io/badge/Status-Active-0d9488?style=flat-square&labelColor=0d1117" /></picture>
-          <picture><img src="https://img.shields.io/badge/Rust-6d28d9?style=flat-square&labelColor=0d1117" /></picture>
+          <code>Private (In Development)</code> · <code>Rust</code>
         </td>
         <td width="50%" valign="top">
-          <a href="https://github.com/alvin-feitsma"><b>📡 ESP-NetMonitor</b></a><br>
+          <b>📡 ESP-NetMonitor</b><br>
           Web-based network monitor firmware for ESP8266 using LittleFS, ArduinoJson, and embedded web server.<br>
-          <picture><img src="https://img.shields.io/badge/Status-Active-0f766e?style=flat-square&labelColor=0d1117" /></picture>
-          <picture><img src="https://img.shields.io/badge/ESP8266_%2F_C++-7c3aed?style=flat-square&labelColor=0d1117" /></picture>
+          <code>Private (In Development)</code> · <code>ESP8266 / C++</code>
         </td>
       </tr>
     </tbody>
   </table>
 </div>
 <br>
+
 <div align="center" dir="auto">
   <p><b><font size="4">📈 GitHub Metrics</font></b></p>
   <picture>
@@ -156,10 +152,12 @@
     <img src="./profile-3d-contrib/profile-3d-custom.svg" alt="Custom Animated 3D Contributions & All Languages" width="100%" />
   </picture>
   <br><br>
+  
   <picture>
     <img src="./github-metrics.svg" alt="alvin-feitsma's GitHub metrics" />
   </picture>
   <br><br>
+  
   <picture>
     <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=alvin-feitsma&bg_color=0d1117&color=2dd4bf&line=2dd4bf&point=a855f7&area=true&area_color=7c3aed&hide_border=false&border_color=30363d&radius=12&custom_title=Contribution%20Pulse" alt="Contribution Activity Graph" width="100%" />
   </picture>
