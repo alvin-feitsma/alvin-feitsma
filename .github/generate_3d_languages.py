@@ -120,7 +120,7 @@ for idx, (lang, _) in enumerate(sorted_langs):
 
 # Isometric projection helper
 ORIGIN_X = 450
-ORIGIN_Y = 120
+ORIGIN_Y = 105
 TILE_W = 14
 TILE_H = 7.5
 MAX_BAR_H = 72
@@ -189,7 +189,7 @@ cols = 3
 col_width = 285
 row_height = 24
 legend_start_x = 36
-legend_start_y = 395
+legend_start_y = 425
 
 for idx, (lang, byte_size) in enumerate(sorted_langs):
     col = idx % cols
