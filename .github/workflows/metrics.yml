@@ -30,23 +30,13 @@ jobs:
           config_twemoji: yes
           config_display: compact
           config_padding: 16
-          config_order: header, languages, habits, activity
+          config_order: header, languages
           plugin_isocalendar: no
           plugin_languages: yes
           plugin_languages_limit: 8
           plugin_languages_sections: most-used
           plugin_languages_indepth: no
           plugin_languages_details: percentage, bytes-size
-          plugin_habits: yes
-          plugin_habits_from: 200
-          plugin_habits_days: 14
-          plugin_habits_facts: yes
-          plugin_habits_charts: yes
-          plugin_activity: yes
-          plugin_activity_limit: 5
-          plugin_activity_days: 14
-          plugin_activity_filter: all
-          plugin_activity_visibility: public
           extras_css: |
             h2, .h2 {
               color: #2dd4bf !important;
